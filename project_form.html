@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Technician</title>
+</head>
+<body>
+
+    <!--
+        Project: Local Services Booking
+        Student Name: Mahnoor Ashraf
+        Roll Number: 73
+        Assignment: 1 - Question 2
+    -->
+
+    <h1>Local Services Booking</h1>
+    <h2>Book a Technician</h2>
+
+    <p>Fill out this form to request a local service.</p>
+
+    <form action="process.php" method="POST">
+
+        <!-- Customer Name -->
+        <label for="customer_name">Customer Name:</label>
+        <input type="text" id="customer_name"
+               name="customer_name" required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email Address:</label>
+        <input type="email" id="email"
+               name="email" required>
+        <br><br>
+
+        <!-- Booking Date -->
+        <label for="booking_date">Booking Date:</label>
+        <input type="date" id="booking_date"
+               name="booking_date">
+        <br><br>
+
+        <!-- Service Dropdown -->
+        <label for="service">Select Service:</label>
+        <select id="service" name="service">
+
+            <option value="AC Installation">AC Installation - Rs.3000</option>
+            <option value="Wiring Repair">Wiring Repair - Rs.2000</option>
+            <option value="Pipe Replacement">Pipe Replacement - Rs.1500</option>
+            <option value="Electrical Inspection">Electrical Inspection - Rs.1200</option>
+            <option value="Pipe Repair">Pipe Repair - Rs.1000</option>
+            <option value="AC Inspection">AC Inspection - Rs.800</option>
+
+        </select>
+        <br><br>
+
+        <!-- Urgency Radio Buttons -->
+        <p>Select Urgency:</p>
+
+        <input type="radio" id="normal"
+               name="urgency" value="Normal">
+        <label for="normal">Normal</label>
+
+        <input type="radio" id="urgent"
+               name="urgency" value="Urgent">
+        <label for="urgent">Urgent</label>
+
+        <input type="radio" id="emergency"
+               name="urgency" value="Emergency">
+        <label for="emergency">Emergency</label>
+
+        <br><br>
+
+        <!-- Additional Requirements -->
+        <p>Additional Requirements:</p>
+
+        <input type="checkbox" id="tools"
+               name="requirements[]" value="Bring Tools">
+        <label for="tools">Bring Tools</label>
+
+        <input type="checkbox" id="inspection"
+               name="requirements[]" value="Inspection">
+        <label for="inspection">Inspection</label>
+
+        <input type="checkbox" id="materials"
+               name="requirements[]" value="Bring Materials">
+        <label for="materials">Bring Materials</label>
+
+        <br><br>
+
+        <!-- Address / Description -->
+        <label for="address">Service Address and Details:</label>
+        <br>
+        <textarea id="address" name="address"
+                  rows="5" cols="40"></textarea>
+
+        <br><br>
+
+        <!-- Hidden Roll Number -->
+        <input type="hidden" name="roll_number" value="73">
+
+        <!-- Submit and Reset -->
+        <input type="submit" value="Submit Booking">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
